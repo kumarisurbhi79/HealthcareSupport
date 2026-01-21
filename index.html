@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jarurat Care - Healthcare Support</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Jarurat Care - Healthcare Support</h1>
+
+    <div class="container">
+        <h2>Patient Support Form</h2>
+        <form id="supportForm">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="text" placeholder="Phone Number" required>
+            <textarea placeholder="Describe your health issue" required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+
+        <h2>Healthcare Chatbot (AI Concept)</h2>
+        <div class="chatbot">
+            <input type="text" id="userInput" placeholder="Ask your question...">
+            <button onclick="chatbotReply()">Send</button>
+            <p id="botReply"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
